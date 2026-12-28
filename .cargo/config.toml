@@ -1,3 +1,0 @@
-[target.x86_64-pc-windows-msvc]
-# Put the C runtime inside the .exe, so it needs no extra files on another PC.
-rustflags = ["-C", "target-feature=+crt-static"]
